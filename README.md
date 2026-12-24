@@ -1,2 +1,3 @@
 # AI-Projects
-AI Projects solution
+AI Projects solution - Git Repository
+Author - Sridhar Rakonda
